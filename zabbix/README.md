@@ -132,7 +132,6 @@ Les versions exactes, adresses IP et caractéristiques des machines ne sont pas 
 
 **Résultat :** l'hôte Linux est intégré à la supervision, ses métriques remontent dans Zabbix et l'arrêt de l'agent permet de constater la détection d'une indisponibilité.
 
-[Consulter le dossier des captures de l'atelier 2](./screenshots/atelier-2-agent-supervision/)
 
 ---
 
