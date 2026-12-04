@@ -23,29 +23,6 @@ L'objectif est de comparer trois approches complémentaires pour surveiller des 
 
 Les versions, adresses IP et paramètres détaillés seront précisés dans chaque dossier à partir des configurations réellement utilisées pendant les ateliers.
 
-## Organisation
-
-```text
-infrastructure-supervision/
-├── README.md
-├── zabbix/
-│   ├── README.md
-│   ├── screenshots/
-│   └── configuration/
-├── nagios/
-│   ├── README.md
-│   ├── screenshots/
-│   └── configuration/
-└── prometheus-grafana/
-    ├── README.md
-    ├── screenshots/
-    └── configuration/
-```
-
-## Démarche
-
-Chaque dossier présente le contexte et l'architecture, les étapes de déploiement, les configurations utiles, les tests réalisés et les preuves visuelles. Les captures et fichiers de configuration seront ajoutés après vérification ; les secrets, mots de passe et tokens ne sont pas publiés.
-
 ## Comparaison
 
 Une comparaison des trois solutions sera ajoutée une fois les ateliers documentés, en distinguant leurs mécanismes de collecte, leurs modèles de configuration, leurs possibilités d'alerte et leurs usages.
