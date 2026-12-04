@@ -191,6 +191,3 @@ Installation et démarrage du service Grafana, ajout de Prometheus comme source 
 - Création et vérification de règles d'alerte.
 - Intégration de Prometheus dans Grafana et création de tableaux de bord.
 
-## Captures
-
-Les 31 captures d'écran associées à ce TP sont disponibles dans le dossier [screenshots](screenshots/). Chaque capture est accompagnée d'une explication indiquant ce qu'elle démontre dans le déroulement du laboratoire.
