@@ -147,6 +147,3 @@ Les versions exactes, adresses IP et caractéristiques des machines ne sont pas 
 - Configuration et observation de déclencheurs
 - Test d'incident et vérification de la remontée d'une alerte
 
-## Sécurité
-
-Les captures publiées doivent être exemptes de mots de passe, secrets, jetons et données personnelles. Les éventuels fichiers de configuration ajoutés au dépôt doivent être expurgés de ces informations.
