@@ -1,4 +1,4 @@
-# Prometheus & Grafana — supervision d'infrastructure
+# Prometheus & Grafana - supervision d'infrastructure
 
 ## Objectif
 
