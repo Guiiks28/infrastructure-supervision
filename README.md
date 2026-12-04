@@ -25,7 +25,7 @@ Les versions, adresses IP et paramètres détaillés sont présentés dans les d
 
 ## Comparaison des solutions
 
-Les trois outils répondent au même besoin général — surveiller une infrastructure et détecter les anomalies — mais leur fonctionnement et leur manière de présenter les informations diffèrent.
+Les trois outils répondent au même besoin général : surveiller une infrastructure et détecter les anomalies mais leur fonctionnement et leur manière de présenter les informations diffèrent.
 
 | Critère | Zabbix | Nagios Core | Prometheus & Grafana |
 |---|---|---|---|
